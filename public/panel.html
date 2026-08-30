@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel zarządzania — Dead Man Switch</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script>
+    try { if (sessionStorage.getItem('dms-unlocked') === '1') document.body.classList.add('authed'); } catch (e) {}
+  </script>
+</head>
+<body class="panelpage">
+  <header class="phh">
+    <a href="/" class="back">◄ STRONA GŁÓWNA</a>
+    <div class="phh-title">
+      <span class="phh-kicker">SYSTEM ZARZĄDZANIA // KONTROLA</span>
+      <h1>DEAD&nbsp;<span class="acc">MAN</span>&nbsp;SWITCH</h1>
+    </div>
+    <span class="live">● LIVE</span>
+  </header>
+
+  <main class="panelgrid">
+
+    <section id="unlockRow" class="gate">
+      <div class="gate-inner">
+        <span class="gate-title">DOSTĘP ZABRONIONY</span>
+        <p class="hint">Panel zaszyfrowany. Podaj hasło logowania, aby odblokować konsolę. Uwaga: WIELKOŚĆ LITER i spacje mają znaczenie.</p>
+        <div class="row center">
+          <input type="password" id="unlockPass" placeholder="HASŁO LOGOWANIA" autocomplete="off">
+          <button id="unlockBtn" type="button">ODBLOKUJ</button>
+        </div>
+        <div id="unlockMsg" class="msg center"></div>
+      </div>
+    </section>
+
+    <div id="panelApp" class="hidden"></div>
+
+  </main>
+
+  <script src="/assets/panel.js"></script>
+</body>
+</html>

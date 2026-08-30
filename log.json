@@ -1,0 +1,902 @@
+[
+  {
+    "t": 1788086746228,
+    "type": "alert",
+    "status": "ok",
+    "where": "e1.07b89bd5a117fe0398c6c46e.3008e338e02733d2c9b11dd99bcfeedb.a30db6f011117d4d4c6c0f3392d9e88c84431ff6ccd39968f5b354f057fde1325a911dadf2a7b12926e41d9e69b785867e4df9aaeeccd7781df322d6c70662c19394efa5362da527cff8033c51e4c2f0b568863a73d284e142e2bb1d020a5548f826c0253f9ca3dea620a502a6a51c553dd6763cecc2708f16dde1e3d0046556",
+    "what": "e1.b6d4365f0b4c1aaadb137fde.f1a926df3cf155cbb437956622a38e13.7080ecf88e754a97e654e108b2ac2257e8cffe95742b8c9470f2b43210f093528ccbd189e6b3c9e43c2344c77ce0a27ff6248d0a0f41063ef769055ad1f4a2de28cab11bda641e8cbf1bca9388d7b7376f5a76dcef6d28cd685bbe9f57dcb89db32c3a1544c28bb2c4c7273abda7d4b5f0c5074a3e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1788086362938,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.aeac5f3e3423a1fd0f1ddcfd.f29691c693acfb358122c3359c882653.e73a64cd3a026b1009",
+    "what": "e1.16ddfcf5c0444f00ca1ef73e.f7255fc8ed31e2b241ecd8f32ba2088d.e7726d8b9356ff36725567845724514943285ffcb5579836c3f63ca71be4e7a3d0",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1788083427461,
+    "type": "alert",
+    "status": "błąd",
+    "where": "e1.ee5d07e31b0c0a463681e079.c0cc96130cd771415d4fe878f3cf8d20.1b99a6542169be47dc1edc273eff074811b54f1f80f774dc7461012f94129082e6939604463849cb516bd3e03a38baf29fe61e70b8277d03ebdb59caa127d87fd6a6d5b85db9721c9f0d9e180092c92411924242e75d0e4f2ba6b18a6bb08ef6835db3096b71da0a646d80ed6acf89e7cfd26222dd5082c18030a6e7a50bb998",
+    "what": "e1.9c2f4d76e4b919989d380d2e.8aa26fee62e62300b8b19b969bb79e29.6bd7893745bdf17f7d4430bc79cd40c05a19ac64143a966a262c544b26e958bc7e9b2b901faf08a58870a4b0cdaa49cd11db6ecfec0f0d0e0e5351062a154b839fd64ca98443421bee3eff16b4f3b78050d4095a49a438896a1c8a662ca3c1c4a13cfeaa1673b2d713153d496f6fa70f81d00bea82",
+    "files": "",
+    "error": "e1.55614a1a54196e72276fd398.c22ed8576c5ae4540f5b827dd5e82fcc.c9c2f97f5edade600422475b2258ff02c646c2a55cf5be4b993c9887178ce01805"
+  },
+  {
+    "t": 1787958930982,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.289ca1a054ae30cddaa77a18.396fe48e66e9395612ce7fcfd7d7c385.238313ccad6d286c54",
+    "what": "e1.9c0896d58576ba4c88c03824.d118882a3c58b13a5abab1a07825ab2d.ac0b085100f3077b47b3d267fe9ab9c90bc34c68d82584ae25c52cffa1e516cf68",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956414283,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.4222ac77c1c73712a3ddae33.f1ec06fc1dc8d9aef1a6f295e1f7494a.d090c93e09225bc777",
+    "what": "e1.d299dcb139d7fd8aa4ebbca9.b400651e00c4f3ab718fdf0639ff4a71.7bee9c9e6dbb3c035aef01ae3b4cb620cc1cfd602e5579cee2f3675872416fe447",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956408708,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.68ea4356cefd86509438da41.29de249c6b1eed50fcb1c3ba3168cde0.2fb6b5e3222d13c171",
+    "what": "e1.335ed4ea699ee1f698ecb949.bfdf5c1c416f132da5fea57a1d3e0393.19b39a8df5e1576c830b81fee74329326bb0eeaf63e4799bd2bb5d2e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956401346,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.291ef21e16c05cf1bbc50966.31924c729473a0286bf683d29b3232ec.0e077f525594d9b293",
+    "what": "e1.65168058c77d2074035cb8d6.895802753c1c8901070c55038891fa07.869f4cdff32700408a1ac4cbe6f67cbf937ee5e274",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956395303,
+    "type": "alert",
+    "status": "ok",
+    "where": "e1.08f4b39cfa3bcb328d3c9e74.1c93d3f735947c81554def7cdbaf3da4.15bd5981a49d752fcbc2927cc036134fdea0d6c3302022e656453b80033296e324903726fb9cc732b78408fd7b26585c9787f3e1e19f04d022505ab6c6c4c88bdebe88afd7925bf1251115db414deb2c9a9984fed22b0b2536bca6e7d288c73e01c3047d2cf295f71b243bacfec4a03ae1a8a82fe9dafbb912e2c50879e85c20",
+    "what": "e1.065c07018e1a76b4e375722d.726206e0f8e0a825c11e64efb71e2c3c.04070aeafa33dc14d16ae5b37c169bb2e87b42ea52a6dcf8d53f243c6630769cf567a3322868aef985ae64cc4f901da158b99476672330876654e36aee9eee37c2062de8da513dac23fe1dcc2b1e8b42d80b83071a34c9066c1770816c79fd91777524e96439ed1a7818290d0b5865e40c9d10eecd",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956394490,
+    "type": "login",
+    "status": "trigger",
+    "where": "e1.6255f577c09fa3ccb253e68b.c84ef51c12b390dc2b3a185965144d8e.16bd34f97467a2b283",
+    "what": "e1.b4c24036a05e57cb762ddb6b.ad0cdb0f135eb7fd8e2add2db2bcd485.4fa4cd7af906d61f957c1e595d02328b804e26a72b20b834089ed43a4ce192fbe618e738654fc225cd0459e62ca09fd9f6cc7ce804",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956386096,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.54b2916b066a1668d47f68a5.fc31fdb18b299cd1b4f34376d27d1005.f18977d099d6279b9f",
+    "what": "e1.70398041a87d7cddc761da45.f1cc943726904c94a5173c32f87d046e.fe77e31c1d0bc6bb5774741022ed18076039c4ba6b983e28a3e28cf80058db42648c831c89d5f995ba10c933051f4257ef4098fd041e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956160409,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.29b012fcf315355d4fd1e0a0.d2957b36e74cd68fe49b497805e11637.f60c1fe916623f757d",
+    "what": "e1.6a643dda116b34cfc2fac1c0.a8ab129fc5114dc879fb2e58b346b9f6.a315286c0c9e6ad6ec7bfe39ea62d18ca11ec600c2bd87a1821683a3d55b566853",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787956155102,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.19ff6383759520e662123259.583f3c6ba58f5ac52838c0867f1bd0fb.ae46da3559131f2eb5",
+    "what": "e1.7152229dee4bcb7f74dc9eb3.ba797b81e1803f0f7638a9d3459d8e55.f9c7f239cfbe55152341ea874951b6d8f348b6ab0d17e2254798f62f1e877222467b3f07e56d18970ae404e77ebae6a0f42b5082edf7",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787952081635,
+    "type": "test",
+    "status": "błąd",
+    "where": "e1.8eee9fdc782cc570b1cd89a1.2821a27239e47ba3c6b8612ace9b4d03.df91ccc10543defb8f3a1d89ff6b835d645008eae81949b39549",
+    "what": "e1.7a21146012b4c4fa7edad7f0.87517f6eac2efae1b2d91ad200855b7c.7efa083ff29f23b0329a599ef6874a593644a210b16aea6f5c35fb2dbc2bc3dd55be57a0b9bb0294640e6fd950626b7df36e11c7f256bdc284e0fa403f41bca745eb",
+    "files": "",
+    "error": "e1.d9c5754f723529491a6ff787.4e2de5208ad178319d75f603a1e785e7.9d47210a4b95aab36d3de19fc67450c1f8b56395e7c03f99c32c3724a87f51d094"
+  },
+  {
+    "t": 1787920090188,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.49a44277ac1f408b93fa7121.2f7e9155f0f8b390c9edf9c514455713.a8fff929f36db15cd5",
+    "what": "e1.a39804b0c4925960afadb5e6.fab04a01469b49a2771ad93d497abf46.ba51fc62470a13c25a06556de3e9caeb75b6feb328320385672bd7dfe909a70e06",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787920085554,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.0aedbcbe5828939f6388f095.2d1677244d1c9f806a8ea11cb761aa5f.19fab13083d350a495",
+    "what": "e1.eaeec9e5b0ff51f53a77a145.a6ce37544d956030e7e9fc620da63ae1.d980ffbf5412976bb893d68f37f21e7778fa5033d5",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787920079551,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.28f48ed880b5cb9138de3c0b.0b8ed2acc841d1b73ab8436457a53968.225535bda5214e678f",
+    "what": "e1.8bec6a41191218b9e41072ba.072355189caa146a7b43224070e4a7fb.625e6081509fecdb7dbe16638bf5a3b1c4b957e732c0674477c9fae4",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787920042528,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.9a81558ccd41bbeeedb744c3.79a09246ee91c0de1b3fe19f2b6e39e7.8076456e4374578767",
+    "what": "e1.7176bdba99c8c0c7868d0dbd.445ae39c9f3c7b0a6d89a083287f22f5.16867f3da9e3a6adc871651c41b3097c35c773bb4b2b27c1f25f2afbb9d841fd27",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918858308,
+    "type": "alert",
+    "status": "ok",
+    "where": "e1.eed64ee6fa635332ed9f5766.66e2897a788210fcc2d900af3555ca7d.0f4005cf34596b3a39bef5ddeebb5c43b1376e378d1c716f8225942f953e1332021dd09bc203b745489fc094ebc083164e1d4bec484ac2cd91dfce58b1d247b855f0fe27f7b3a9bf7f43abfaeeb7ba5c3894137abd36aa52250ecc65e26cfb7cf9502397883d4c93c5c19d5b37f4b80db541398874247921d0beb6b8772dbeb4",
+    "what": "e1.92a00958f7954781a937655a.b8e61acc5ba300d073d5416c0b0bef64.0453088f6c7985f7f9d2f7d1b37180b227bf11b30cad29e49870f1d45ec1258cd85e1a79cb41df29bdc102742e3b391dffa81e22a8debf4f43603de8f333bc31533085077e4649bed5a30a29bb7b221b35079f70521532c024603b681e1937e07411d72074f81d53bea15b0bb34a35673a85a332a8",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918857763,
+    "type": "login",
+    "status": "trigger",
+    "where": "e1.6c8497be43d267a3fda03bfd.acac426641476151928655d799e5e819.7522d4451260dacc16",
+    "what": "e1.071f71e6d64eb86a8cdd7ab8.9baa50bc2447269788ff64fb5c993e8e.a53ab844f848b4830da6bc3ce397252e9a5204f6407696afa0d24a76d5e200806e463e45723db8e1e48494f207ce2f5ae8c37e30a1",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918852689,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.ee78365401fa31eab0c5e2e9.52a2ef6fc2731ff793e2523c364dd9ab.74d682a5025ca6b82f",
+    "what": "e1.3288f6534736efaf143d137f.763eeb7c65acbe7fb4f9e5c801fc8d2e.2da284d2bff97d353abd539339e7f4b152edc8bdff1c973e6b26715103dcce719e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918847175,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.1b199c40cec1611ea2034b30.add823e28875ea9ba59123657b814a85.7e140586b7fb0aa5b0",
+    "what": "e1.56a58b874bfb887fc564f8f7.d13c18ab3eec1d6cd5eb0604a45f394f.1d164b97f4b436d8bc1ed0f081b36bde1a3dce626652050c973d3f64",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918842592,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.261c4abecb68a638be808deb.462e7f0bf1bfac4e0b4a39cf47fed20c.56f2e1ca667e3efa81",
+    "what": "e1.aab00df4bf641bd2ff886890.ea35f021b48a576b670a03607a0e077c.0870d2ebd5cb0ba845ae4196209c56a4e853abf41a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787918841553,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.6077b66ee5813665b013d397.1c94c0c16d20b38b5a5b9024d7279989.912ea9c8ed1acf436e",
+    "what": "e1.eb196afe054f9b3501bc4a18.a46ccbf0a3c2dfa714bb332dfda9360f.8f8242a6c8a96640e42d1b270379396684a56118bdb1f583ed83242f1dcd6c6db8a2537665ad4138fd3b5b437d10ef4e16e2bf02d577",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787917622503,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.64b5981847a79556cacbe7f2.78f5a53d2aef4114af134cca6e559f4f.d23d1da9f246eff40b",
+    "what": "e1.6683db43717f979b5c4635f0.c81f44cab33df13a5fe96a155dec5eb3.676627a4bd693de69a1e4d92b2f1c8bccd5d547c15943d2247075dc66516eaec34",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787917603636,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.a17ea2c18e9952d0513523b5.0524485d2fed5dfd430efb49813dd94a.d351a19dd7ac68c785",
+    "what": "e1.c7e553094b7003c52a6ff782.725f5889a0767ed2ec8bf0d24014d99e.482b383ffc6b8411ae4abac03cfa66f43323137ec5750294c4d370c871f574280b50caa2d22af85b4050bd56a47b9406b7833a07696f",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862470305,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.92351ab8cdfda7750753d0fb.7ae894d3daef696c7a8abccdf2b58fca.5476e73f8d557fca8c",
+    "what": "e1.9bfb78eb4609c7ad4f3ea2d1.9fa862dcbf7abfa90f175dc15e2a339e.06496b0d6bf83f5fb4ec499f29a60f2388735bdc6d7037a8d28eab73ac5a3f3305",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862465915,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.71141b4e412ce79fa0fe10a3.6933bed7af963bf21e833711bb1fb655.457dbc894050fa96d5",
+    "what": "e1.e7400e7c10fe6d3250244acc.f4ab989542fd1384b53685cbe625dd2d.6b59ef7de867a7e2beb02868ec47da6edd9e978c36767a6ab7c003cc",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862459371,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.996a27b8a828a6cc10f1d694.2948e3b3b48e5714f87125d644fc915d.f281b2ca93de103313",
+    "what": "e1.fc62b2f9d291fae3f105fb9c.3d18b95a916cb97981c46912d26fbf0e.64e53b677e20a354a4b6f6a2ee9dac995afdca579291f2591fe652fe7b2e2161c6",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862398864,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.c5efa7a429377f0cfdba2240.887abd1dba78a9d93cdcb5e69d74995c.acfdcc2f52ddcd7b64",
+    "what": "e1.1bcbf5a1472004abe88a0e94.2173ca0656079a392098901f35f0638d.5345a19c0e6add491e05cd47b2f7bc78807a9812557aae95ca7313938f6b6b191a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862350991,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.b259920252f637a38beaee90.b24086b6c9f1bf8b9491ed3536547968.3a647050aa2c9bfbd3",
+    "what": "e1.1ba54ee66ae6454d351702fb.a80faf1f3440f3c028119eb39c1eaca2.91a5da3d28c2e2c535dcb5b390fe16f5cb836310058f112aea804b5dd6731766f1",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862346276,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.a0072dfc170f5d6684a07e25.0d2eb09e2d41ee64a670fb9258f9ec57.92a93fa2c394c6c54b",
+    "what": "e1.e7fe2e6a7e03c35821992147.6b69b606a1775d1b5432c0011b981584.59f69c95b99d68e63eb2324c106ae8302fbcef6b56",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862064672,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.bd16faeb7041cca21dbdc046.1131b6320730fcab0dafcbc455c93503.57a3e14e9db879eb2f",
+    "what": "e1.74cad881d5b9d5e90cfcaea7.8f19a87148e8e315bc4d11167a4fbe65.585f41659af707a8eec039dda858343012666d66015e5e14f76878f2",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862062030,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.3e736ca470305e333ed5fa4b.e3418bfd2af5c8b25e35c4d968a6724b.ebf23de6b576d24d9b",
+    "what": "e1.b785f82902cb452bcd7ce5d9.9ce7cd94007d53154e5c20aa32fa3fbb.1bbd9f34479cdc70271687b57e2e021234e065ab8db8ee4593b899a5890495152d072a4d75d89edbe44c928f8ae1431905de45acd548",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862055039,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.a901ae130108020d6c2cb421.200276bd2c819476f64eadee699f2967.f1f41d24b945ed1e48",
+    "what": "e1.3d565044c9743722b18ac8c1.9a63eeeb20f106bb02c0d4cbf9342a59.999f1c69c3fb07afc5c882bd9c5810e7e9b3e49769132aec7003ad29697c42cf07",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862052625,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.5136e84064238c77784fef5c.58b3e9e90018da568e35c65aed14cab5.9a86528bbc073dbbcc",
+    "what": "e1.a0c302ee61fc4e61379b633b.5c9365bbd4e85dab11732e7cb37dc182.3e0da308a62038a3d38187de7ba6df19626dd5febe3ef315289b90ec",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862034472,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.bbfc05c7dc863aa1597ef84b.6c43aa8abb0a85aa0c34c2422bded446.6fdb60c51c21f7615f",
+    "what": "e1.7b309bb951f03cf74fb9331d.0fbd2c0420aa2a818af20c5f7fec925b.e95be8b43cfa98cb622ae86f7f889c54f4b05003ea",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862032909,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.fa4181bf1b86a4f69454617e.8d06605dc5991f2b1bd6c85cc6541255.258c78a356e0e3921a",
+    "what": "e1.9520f0e9af301713720e7345.0492959837bd5e76aaeba1132a4c297a.07420c70f04b3b4af32eb33c862d80356089c6c83a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862031226,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.3d5611d6a2ee90c51806414a.7b483e1652a6fd578995097b879ad82f.206be975fd7bbb31a3",
+    "what": "e1.1edd12d33c7b0011e28259fb.09f8aeeb7badfc42222eb2b3c0a32707.51e55c86310afd4b3c744cf72c7658a206b5ee7657",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862029482,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.2a9c376f97e8086bd084d06b.74cb7a3f8741b319b08cac250d8c4826.c8100755189eeb9413",
+    "what": "e1.90851accd4514874c9e5defc.8968f03e2c49df448681cbf2cc832430.aa227bcab8326dc18ea7a7e88c7d9fc98c39468d72",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862026696,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.8d8601816c7ac0afb39f9519.026ab341da024897bcd27f3f20f202f0.6b12dd9c8142f10253",
+    "what": "e1.0fa2be08db94ff616ec89f91.db77611f6e4e47f653d0a263f445352b.22e217a0aabd379e1a5a143434a41860b3ff1bb59907aac9c700760f3525af13ae9750d22450e0bd9fea9c0b5e29bcbd36284667fe98",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787862024593,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.26a049e516a9768bc2fb5aee.e095fe5e1458603e340eaa78b86772aa.9156be22a7275c402c",
+    "what": "e1.b500924354bf70f9ee7f367b.6eaf41f27affe8c0a09f2cd1f83daa31.3769eca134e9a495a8299dbda1dd18e378dc7694a1d96b226e272974b642b5c946",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861899555,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.90b1488364c38b3944bbdcfc.423c6208b823be17dc20d9c4b6250561.1faab4021f3a339d93",
+    "what": "e1.d1b5a8ab7859d419f2710723.9a2ae932a4970eda9ef382dcbc869bad.ff0aa00f91743b0b1dfcfcd3b54f4573181fd990aee6d3357d1ad61bac95ea3d789d6d842ddacf695153f415a4296758a13a4c471286",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861821193,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.bdd3008a40238fa5ea4a85cb.375d406329c2e6f82149cca5f86bd97b.760325f745b8c2f3b6",
+    "what": "e1.746c008442a2e7c5206506e5.ebf330bce5a46a89d38bc0d608957565.221285632669a93639751ae4037c590d91a0b6a3b514d63717d45001509a585e44",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861812989,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.a64da771de8f04d6e83ce109.44115483425f0ecb823f76a41bb9b607.7c121b389382c6637b",
+    "what": "e1.3699148237492ad720c26e17.18a09b793e748259785f921947b966c1.d7fd51757953c6d81d5fe732c2ade5278d0ea831b0edf7728e81ff0838d4b0d01b11a886afdb527f0fb89a078e504292187bab7dfe77",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861627229,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.a4aaa87d84c341b8badae117.dc98b1c7cbac19f90b23c21ab3d0ef50.4d39fa32e394cf6f96",
+    "what": "e1.232ead388c16e3f33ab1591f.7647a47d1f27e636bf3982b4ff85d352.598d16906c9e7e46e3c314355b36f83660ebfb0f54312247d3d80dda6bdf107f2a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861173799,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.26bbab163690cedd54393815.c6dd140ef5b7ca3ecc4440f7710c3769.8f03f6b255394ac325",
+    "what": "e1.81a7858a90d230d5d7e5eee2.aa8d8783f50f531953c9e02ff4e72951.9cc0efd776508636213e7855696c1ba80c98e6c1e5336a7d5e79018d",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861171278,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.c0b7286c6a4dda5a20c214d7.db4729c5294e75483047847b62f78620.6454191e4abc5936f1",
+    "what": "e1.34de15884b353ca0bcb63d6a.beb9d5cc2b1b38ad07ce1902e83b42c2.1693841c322d1cc9e0783cd4a3f6fba78d40f01b1d",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861158148,
+    "type": "alert",
+    "status": "ok",
+    "where": "e1.31dc7110b899370de1be009d.db624cfa6daf79b72ee8740e4a908f44.f426af93ede73fd3cb42bc804a35454ca77bb8dc87274fcecf9e3084d3613cce8ff9797368270f17d277cd250a9460485e441cb2e8c4156e8178a224a48ac862282cc51df6587486817ffbe00c1254738a4b740b03f7d0a564de37d0a5aadc0055b27239706e506bd15782b5d81bb6930ea3a16886ddb4f8dbe88b919f821555",
+    "what": "e1.2843c57384ff2322fa82fc65.d2af05d93f98cb5499aeac90ef2849c9.59b7c8907e4f8f2a65f990dbfceb8cb56b2e5a00dc465c29b100e57c2e47ad0ec5490be52933321abe58e10dbc6e527ed0f380a4ae0df468af29da062ebf56eb82953f1d001faf93707bd70baf49b59a37826be7a8c8e47745385820285539bc54d9a29946fd12d8e6448a0fdfc96789cdf8cb13f90c4949475f972f0a8ee50d",
+    "files": "e1.9952e651fed44b35b3add016.e935562f36f35e7123b7459d335c1d18.ce67cd5310648a702a13bc24a710b400c89572a8c0c9b1e812231b0e6921b9501fded6c7c38f7161866727cc07b733b51e9f07524c437fcae43ab344dfa987df0351063091b27c9a8ba9e2b4a66082e6dac915dc5f5a82d052be43c4b1f00cab5fd08fb76f65cc12cc7ce1dd2b939bfb71c779851681423690e2a3c35d25ff9cade8042603530d3f1471451163ba1ee97c8f97ed0566599b1c1984d7d08b98c95fae33f192e353b00f5e7c8a15be7f93aff5fa6a683b57a0b335a4dca61abc115eae3d897ba78cc095832fa98776f90364726d0b84818ec14bda33cb964a6825d3da2df3f8524603",
+    "error": ""
+  },
+  {
+    "t": 1787861153254,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.256e575f56c170acaa920b0e.a623594d220f037624da52206ebdbcd0.15d780ddeb33ca1fbb",
+    "what": "e1.0e310b23fafeb8abb10a03c1.84877aba0b1700792ab271ce5f5737fd.c38f9cbdf33d169ae469306c31bd315830961f0da3c604673ba080e56d39be92e1a98549b226460f4c53b53e7e009bc0c900912b18ee",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861153242,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.2d29591bf8f10530f35c6fee.d73d7109e7410d8823fc6bc4426e33f0.99eff56906d94db8af",
+    "what": "e1.f89e3f0a6e48150594fe37f3.fb98db626b14c7ba5e84c6b7ee584de9.91c30e988ab22ef762b6cc31941451d92b7c6fff2705cc12cbee97095f36b50958",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861153235,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.433fa7753729292f66036273.46cf5ae97c1e63aaf0d0afe4ac4520c7.34e75f59f1c7e719ac",
+    "what": "e1.1be3236bc3998eb079259606.cbb75d7fe2986134961574873b2798c2.1e3544a1994630a941dfd1e4ed31a5b115c3fdcd4c",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861153200,
+    "type": "wipe",
+    "status": "błąd",
+    "where": "e1.fb725ac42735848831dede70.0463f27ff77680f48813aeba3e3fcb1e.d2bc7a89c5ab380218bec481c764a7e6c730d675d812c3e7e6117869",
+    "what": "e1.fe2017a7440d4206c3ca47c5.778a8c2b9c43da24b008376de9fcaa3d.5b04214fdc04c12f87567645b5a8785bdafdb8e5d8ce24bb1c154ffc",
+    "files": "",
+    "error": "e1.13fd94db0808523349a14e78.4fe011c6e2fdc2d0b748aa6f99b80552.3eaea1696f6965242294dcba60a92373a4e889c7"
+  },
+  {
+    "t": 1787861153199,
+    "type": "login",
+    "status": "trigger",
+    "where": "e1.dcc79da9cc2fad8ba836f218.307ce9529402c8680c80f5e8b51afcc2.c8f7c216b252f51b60",
+    "what": "e1.54f44eeb010fabed3c1266de.1c90715d0a07cf6aea8b2cb7ee9135c0.915305134177b191e8a733c1c25e4608e01c02fcb8e0c1dcf897dc586462743fec746675510aa7eb46f5ccdee201d3d31633fd3b27",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861153079,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.6e41aedcdda49a090b545f82.6cf049afe1cce28216e9bce7de4b419d.c8ddda9fedbbf98a85",
+    "what": "e1.fe6cad5144574b2269f78078.20810cabbb42dc7d230f86378c6c8622.8bd5d7cad1cb80df24d4accac088da3f6fe6acd268",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787861153059,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.b7d7a6e048a4dca55f4ca361.407562f300c493a96bd23fa33c5319a8.5bb9e1d663d322d3c4",
+    "what": "e1.5926479bf8feff20e91621fe.70c5acbbf7b656e177b7b844bde06c31.f01493f366d2ae7314a593ad255fcf8d986713e2f73e63c74ae8fc37",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856397361,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.d582eeb577819592082608cc.559a5dddd3dffd22587ec5bdc2650449.062c6515fb109549f0",
+    "what": "e1.9c203cc2cf9667c68d226016.143d6722b9fb8ac32cd28e0f9ab7f412.cde08ebb65a3121ff4dcd9a04f2340c95bf4e683dc9862fbd6591f2e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856394228,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.f2a2119a5c0ff2585a3a5a7f.4962d5d83a4a0bb680ff6e065ad5b710.7e5055f80acdd82e68",
+    "what": "e1.8c8bcd7f7a884323835f589c.1725531fca8ca27a31b17937da2ad90e.f2a31577c71f7822d03e2b7f7f6fec371d6059ee10",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856392984,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.90e6669e8ecc9361ce815cd4.f9ae58ad06c828b8b3eeb46bca403786.14c5081812786badc2",
+    "what": "e1.bff6bba5dda660ead925ed3b.854d67b22aa6976b72b9ab5c88ec92fb.69acbf5690c6c54841752ba154881976f81ccba626bed02ddfbfeca5c0a4b6797c6d8f45177612599de986f2f0c021c4dd39d901df4d",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856390669,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.26627de141cfa70414aaf54e.3faf9d748a3c479d7db589ca2aacfae9.41feb5f373e3203262",
+    "what": "e1.afea1b82723ec8e22445a725.3c4b1ae7e54858551b009509993b8ca7.32337d58a7298657b2d11c853e35e1c9d78772873b0d4bc43ebe9697634317c9dc",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856385200,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.1f0167ac7ddcce4bbf26230c.ed7760a4a048d698a0c389776d02f674.596b40f009be5323bc",
+    "what": "e1.be81169a367e75f5c15dc51a.b2b2c0411f7453855ade75d1f6257a5b.d405d21aea7e7150e1501005de1fd7ff8c8bf53fcf7f3d4eb0901008",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856383823,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.5dd613e3cd98ea0ecff32c84.bd55affa88f233b906f6f1baa863ec95.3b563b194f18e300b9",
+    "what": "e1.8264e63a18c060e8dd680d63.ca9b4d2895d65c7d32ab2c0212ba0f90.2c58fc62fb88a2b6e84749b420d2e203e267a7bf39b71ae60bde02a13c057e9fbc",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856380902,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.b974c5573e5fab73841b5f74.e1dfd928ff7dde821b0644e2f4372442.dfb6d6830edeb42c29",
+    "what": "e1.d21ae382b06094bd30fcda72.0e60536034bf3c117fd90b64c0ddec08.55302f1ca3ac4c8c315f7c90bcfa17ddc0fc380475a55db7ad3f5277",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787856379949,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.37adb8cdcc455b6f917d1879.165511743c18eaf8b381c6038e081a71.51398b31e47c2bb712",
+    "what": "e1.f0a55a47e4d992da3bd162ec.5dbb012e0fa9e2e174b15876fa0bab2a.71f07925db76629a986702c18045c415cb8e6ef3b9753c6192236fc750b2e05759",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787855442583,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.77c41de79625b0a160b6410e.781eb51c7ac3f598e30e6aa7ac2a4b19.1b7009708f743d7867",
+    "what": "e1.e39fe365d5b7e7234a1d68b5.36eddffc52183c97ce5634b5c78b85e1.2b6702c5ac46e6c1fcb12fd18b2872db8db73e1b37e43d6359ddeb9a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854893134,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.ada31efdc55a56a929e378d2.a3794ab0a3bc283b9fdf09e723780bc4.9313e7948d6e96c79d",
+    "what": "e1.d49733d55045217652a90299.a24ecefba00c517e7640251456c27560.0172762b21d7eab371f2942fb646755d790936e609a5aaddec72ced678597046e9",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854374321,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.945bfce679ce18ae32c14d84.3408eebfcda473b850b13a6ebf07b6aa.10732fa7e859c64d41",
+    "what": "e1.ba0a79a2b5b91991c4b5a587.f1510a7672193fafc2d18a56d8405f3a.7b5b54d41bbb10c4d2cd4b35c0046d6a25fa98444740182a99b2db28",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854372005,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.8e8291f2efe77098d42f5bc4.7d16d00e30ed232571490fad46f3c535.3340d22607f7101950",
+    "what": "e1.a6f5b41052de3ae9158c2bf6.41223508eddde5fa5a8e345c5974c799.fe50a055e45a99b13421b9cf661b627217350e06fa9c47134d45bbac860f07fc6802fc803162e05291e5787e96c31709be568e23185f",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854371132,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.3f7430cb3abfb6d0aec0c729.a74345d592450de108a80fac07758778.a3a25547cc7b89376c",
+    "what": "e1.a6cb8c4b9251fc70d9bf520f.94e8807ce29b3a8f7a4e671d372088b7.514452bb52fd6b8ffbb5c0c65e2336021bd12d1f4f3b5e1a1048b966405ac69030",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854368602,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.76712c2b40527c9159edc4ea.9e36a2aedf495efecd8f32ecd6c9788c.6f50b62fccd4fc1e79",
+    "what": "e1.2914121d292e528cf090720f.f126c6000d6e40382963ee96bbdc2a12.c46bcd7707d26ff2334fd43c97bbc3991d67dc85e46c66d5a5f5e606",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854365875,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.c8e4c29e62ae7f7d616082db.01a373c6d49d1df61b442bf0547554b1.4e3880bbde7a0d742a",
+    "what": "e1.a44c945094f5874bc8f6e870.117bb4f8af39e00e4c35a50be405fb49.3b440f5b6b0216bc54f58b9db5f19baab351f8db81c1c4cfdf2dcb79ba900898c4a1d04f7b24e7e71be49d5e8fe20df5e3388d1d041c",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854364335,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.354610658705ff90493f334f.7ea5f30bb80bb6ad83a1f963040d9550.86e152d26ea254cf5e",
+    "what": "e1.971acaf63ecc97a7f4466191.bc052b3b26a7aaa382661b4682bf7bcd.6f946bd9dc5300aa34fd94ec6c8d055da9ff5505d5f84955cf9b454e7bec78aae5",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854332228,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.6b8364bcaf6b4833cc6c447a.3b5d00a7ce697a0c88f1e9a9e3cac9a4.dd8e95534504815fda",
+    "what": "e1.13fb040ace7381de9da5744b.69fb44f7ca34723e8036b335e75221ea.4156327d4744f210dc9e40b4ed23fef78fcfd9efc0a18e6f94d49a02",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854325965,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.ba983cd28be11d57cad8e948.af3b075d9d4b948b07951460216d7b61.932a2466891b0ffe55",
+    "what": "e1.77f5d927fe5b9fd86cb88367.983ac6790d491a16f16b8db839831d1f.c03b47546001072f2c77c2618aba91a84a69c6566bc472168d5178e975848d8eb5",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854322839,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.9695b016830a3fe2de04038b.f07bc5d8af78cb96ab7ce3450e53c1e3.55074832d6f2e8b5eb",
+    "what": "e1.aa3ae5afb815a9088649aa44.4772b474db01caec19efdf200f862a37.d5047784a8e4f58cf370dd8fff75faee770aabb997",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854322225,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.cabc94f674dd1cfafabacfbd.33bab7f8623106661a3ec4252b7446b6.bc003e2624dcac1c09",
+    "what": "e1.0e78e535a051864d349a34b4.d1e42e52f81643c36213937cf17b09b0.41e0361be55f60fbbe7f5085ac32c63caa5eb18605",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854311585,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.7cbdd1d7f7e9e04d2bcfe24c.8c733a3b9cb951a8224e237cd7052a4c.7c70ab1520dfb1d7a1",
+    "what": "e1.7f13bfe2ab64c8d99bc3ad48.8fb7c8f2c59778228cb2619a21993cc6.0bf0143bd4a0c1d5fb4e1907eaf5c898a6d33dc4c1",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854311426,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.6c0b40b8279a1a0fefa0887a.656ed535cf50a81505e47794573ba13a.1fd698cbcaf845b866",
+    "what": "e1.9a02a9ce302b756b4e84adcb.8d091210d2316575e198b2ad274b4f56.21fb89ec5c8300892d2366bba3abb2d9a2107faaef",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854311247,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.b1bc3534b585c3ad98191208.8ec9e384e8695d15e1743cf648ec34b3.7a90cdcfc4d0c1cc6f",
+    "what": "e1.30c1c5929fb71b4ffd1c28dc.caf8702708f6c4deacbf8c6481151a00.37367f9ec6003934987cbef0dee511d7cddcb02f0a",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854311110,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.009656b916a87d087fe8efda.bba388e7243b9e733d0e1b8f5d3c24fd.dbc4814d3ca7e1697b",
+    "what": "e1.f36144dcd573cb2cc80ff7a4.4a81daa9018c7322cc7ae3d0c989129c.b93ef9c95df706a9cab50bd634cfd1b537669f1b52",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854310120,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.6aad00c68c23c811f9680ab2.274a3c07df40b3c4f0ebeef9b28f6d63.faa2e7eef9406d2208",
+    "what": "e1.3c8d926ccdcbb4a4a98ae880.7474b4411e5273db67dabf25ea0b44f2.1ef31e1dac195d3b44a6e3aed31e21b2f0bb2b9afa",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854308230,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.3ecd192813373e669c650459.c40024a6b1593a45ddb42012fe8d32b3.d19032f17c2b3e1866",
+    "what": "e1.418eb45eef9930ef43a570dd.a83bb6c482dfcfe4deda159b44193984.d18e67852f054ac5bf2b589f79e75985398029343ff019335a8ce625",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854271176,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.835d8bc117d63113895f3ed7.2a3b4b202d34fa339f3dda19f3ae5f3f.ad5506e73844050c78",
+    "what": "e1.06762aa40774e4ee422070f5.582ac6c75c7df43287b20fa3d286da99.f9fd1e428aeb5079be6ae70555ee00c7ea0f1e59c0aa8c1aa12325432d45406f49",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854271150,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.de271febf6ecdf8fc0116d26.af87dfabccf81ea4d3cf8fff00d9731e.05a58b9591bcb2c6c4",
+    "what": "e1.5c2a4cc028081db44631d876.b4197c7b4f4bd871c0c46bc2be0ae6a3.651e43cdc1ca5f907095f46cd01a0fe00a4861e61c",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854271071,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.b8004357d1acce89cf9f0b51.17027358f382d4f8a32eed1a49846176.77a72b4389fad6e00b",
+    "what": "e1.8bf77547f14472e38ad04dda.f2604613cb1c4b503708243f068519cf.6c1a8261b53b760797e81aafe968909bf023b3967a519477cb5b39e61475b20300",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854260302,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.752bfaf25836bb532755279d.cc7c8667be74f0ce7d09f30ba5e527c0.86facd0056a53cd95e",
+    "what": "e1.1c5325b0e9ded978a7a385c3.7d9e4b0da1e1a1da712b6ad79ac2c70e.253e5ccb52d4ef894e9779d819aba08d0b10bda2fe",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854260234,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.c752691a1e52801e45c91453.9966ced063e2202442b85891169e174e.ffe7858d291035193b",
+    "what": "e1.f2c35a649297e46cda1ba5cf.7c5de3207d816efb160f1e414eb60602.f418e5649b87fcef6e3825038fa82683ebb8f22efa",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854220959,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.89f6a74cd8d2fac5988414a1.9a5ff15af7a64c4eedca35786d504eba.8dc6c7d9317dc19147",
+    "what": "e1.a334f1be25257f83ceb21007.ceed410a1193059cf48981a55122f601.98439a1d0a3d090a24d110befa1b8d07cd12c92f61d2000221e588bb",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854219002,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.61acc39203b6a34c25d5d4c2.b7941b590dddf414668b04626511606f.5e0670c81722814135",
+    "what": "e1.aa7df1367c51bd5e87bd06b7.3fe4ae8f5ff5c57df287f355fb2071bc.a47931b14247c22c7458bf5e0454a8a771a84ecd718a2fc8973f1c83f723056a1e",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854215981,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.b34a650289e1fef5a2170cda.b1b4707db7551493a876ea2fee9957e7.e2e586c0f117c67c4b",
+    "what": "e1.4f317024dc91f10f03391234.ba0e44475ba52b57ac88c1c70d0ace0d.07d3a2629c014f16bde9b1b0fb7fa06816da2325c8",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854215965,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.3cd0954024c136f5608c9241.cd036b8afbf5768e2eecafc92218d8e6.582ad3b553df199e42",
+    "what": "e1.e2120a185664ed9a58b4eb37.4d40369a9fb1c3233bf398c322c48463.492cec323976b2ee0d3ddbea55cb87fabeeafeb287",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854215901,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.6ee495227c6bdea19055b9d8.bf91cd9fbc0d11e79dda7983784dee4e.f02a6dc25056f6daa7",
+    "what": "e1.01d255494d7cfe204b132a0a.d676f95e4ca1db74e529a7a1fa88f165.70b0778f0eef321b20889609c50647c4a4be01c8fef10a9836f0b520",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854215131,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.574f3a78720e15a586551dc6.db21bdb4043c368e154a7bde51bd54b7.8928dd874fe13c9806",
+    "what": "e1.8a8969e31ff27da2a099615f.5393068fb2b5320ec948a80bc7680ea1.9bcf6d0340f78df68a8a483aa0c92cd76b461bc418ecf6d862a140c3844be6bcbd",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854191106,
+    "type": "login",
+    "status": "stop",
+    "where": "e1.13fc44b433f2dd837a3f2af3.08247e537e374c70a1af6e7864fb8984.9b24a26726ea669e06",
+    "what": "e1.93479c5f1cfa6448227a0707.418d557f8ee483549a4b7fee38d3cb2d.0c50eaccf9186628ce2eff5eeed80d41273c1512f9c35541b03ddabd",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854185526,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.14ba8f40e2d7e7bfc4c324d8.2c1344de31a6a1358081cd45c91a4292.ab15087197c93d334e",
+    "what": "e1.ec1b3feb9843308b58e0ab9e.44930e014fda9df0f3d8830155b1c800.521c751abedd62deedce877c444cca0f065820b5599922990a8575a704fec14b71",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854016190,
+    "type": "alert",
+    "status": "ok",
+    "where": "e1.d8dc4a40420a03039ef3c4c8.f932dba96318c76640ee9d5074f4d7c5.b9fc20d3e37a41d970eb8c62936070adb4c39b0e898182c82f6e6b87dce3aee5c316e3992480018281bdae92047b83f72e2c1a3aca040199672ec0bfcffaf8edc66f2267acfb6d60270b65e18e0a4ad65e9eac9fdd4a033e62ded1a0cce1042ab32872882c18bade82d59277c25e496f65f0e0547c7ce69628e176fe17ddda3d",
+    "what": "e1.7c1d8d63c56fea6c50b7f36b.65c9f94dea4a554a7bd2c87ac275dad8.23c11b4e3ddb2b9f4766735a9607351e6a5e84d460bf712256fa9b548616190facdf75f0b2190c5388521e46c85a2cf2134658c8af56a087d293505e91605352a6a2ff64c2bdf7c7dbcac5d6b3284cd4cfe15814ae4085925bcd424e355a60b8b330a6b187b89b07f253398293627f0e301ddd4c1a5104bb7c1e9c76dfb07bb1",
+    "files": "e1.94d8b90ffd27e93439cb0677.c82cf6e3b4ad6dcddeffa62acce4cd4b.852eb3405c9680db582a68dceaee2e798597f57a41c5ab5cc6630e67501409edb99ba600560d17349dac312db7d2e67a3aba7f784408acab3df23bbd72c8313059b28d2dc921457274182a6ed806bec7f9247a1db7ef16a2fa77dccbb3c0f6d5131cd775089c286a6815e103467e8bf8d626b1d6deaabaa494230841dd9ae9af08b86ad786b3d66d431eada5cc34134ef9c03affb36c3441863da42c53728a91cea2390014e6b456c2278ca6e4964b17f6f847f179734711cc4b74f4fc5dcbc06cf85730f774043393de427b303e66d8b7a4f6402cb41c88e1dbe316e5d0af78921f974a15d5123f",
+    "error": ""
+  },
+  {
+    "t": 1787854010622,
+    "type": "wipe",
+    "status": "błąd",
+    "where": "e1.21c2ea2d4709edcc606ccaac.9f0276b00cc220f60f4fa6e1a8312bc4.70a4b4d1334a1bc5927dba784f7fe632863eedf6b1b5682bbb8a4d73",
+    "what": "e1.a2d677d66c39e481458bda16.805426f5000ed37db10026401f0be9f4.c4436addb0c51e2083a92324567d0b9adecf8ce47fdd15392849886a",
+    "files": "",
+    "error": "e1.cf2e78ec934e516e95d17115.a39731c4ff8309ff3ff7bcb35eb11fcf.86ba286bd56bfcab1a6e6cb6e4aabfecefdfabbe"
+  },
+  {
+    "t": 1787854010621,
+    "type": "login",
+    "status": "trigger",
+    "where": "e1.b957a514783d8b8924aec411.891743d7d779e93487cb9cf2b7475ba9.edadd9e3383ef3b7f5",
+    "what": "e1.878a725e0e03167511d13d6f.2f37ef45c9c75b144c01bd78b6614bcb.01e055dcef1f637ac799c4a395ffbd78ff1be269c5b541c21e06614b8c82641d8c697414eb18e6caff7a5982880aaa010dec923e58",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854006229,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.dbc0ddc2ff84e3b84e08af2f.2bc5baf218cf7416c66e5ea4d631df4f.6deb540746fd4eaf2e",
+    "what": "e1.4e79eaad34d31c59adafe791.1ecbe40f35c34d1c51f65e6dc9d2c92a.aba4d6b00ed644521bfbc2d4abd3196fe68627fc4f8c2f97cf935aa4ac4bddd03c1e076d1b12ebf466e2fc1a94c5c9f1c9d4424326d2",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854005299,
+    "type": "login",
+    "status": "bad",
+    "where": "e1.18f542cb0f69d92627e709f3.7e9e8a3a41e4293153bed95a4c8d5a6d.a2fdd452acb0799041",
+    "what": "e1.02881bd6902f9311a4bc2d62.8a0f69333bddc7c3fc5591b34ddff02e.772aa7367f88f06cd9dabe4788fb325de4eef431bf015d48a519c237189e38f7a7f65e0238e71883e38bcab0791a3dcde03e4ea2ee5f",
+    "files": "",
+    "error": ""
+  },
+  {
+    "t": 1787854002310,
+    "type": "login",
+    "status": "ok",
+    "where": "e1.93fca3fabe87b4f604f55030.fd4c8b5b17583d447eec35e2ab94497a.0f80341d5c39710a3b",
+    "what": "e1.152b751f19c484f4210c9b6f.b4d34912b7e7b4d717fd02ca2822905e.30c51533c33105ba1051d341824bd782f016aecc1931abd3a0f7539672554c1363",
+    "files": "",
+    "error": ""
+  }
+]

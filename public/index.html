@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dead Man Switch — PULPIT</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="hudpage">
+  <header class="phh">
+    <span id="netState" class="live">● SYNC</span>
+    <div class="phh-title">
+      <span class="phh-kicker">SYSTEM PRZETRWANIA // PULPIT</span>
+      <h1>DEAD&nbsp;<span class="acc">MAN</span>&nbsp;SWITCH</h1>
+    </div>
+    <a href="/panel" class="back">KONSOLA ▸</a>
+  </header>
+
+  <main class="panelgrid maingrid">
+
+    <section class="gate timer-gate">
+      <div class="sec-head tchead">
+        <span class="sec-no">TIMER</span>
+        <span class="gt-title">ODLICZANIE DO ALERTU</span>
+        <span id="status" class="status st-idle">ŁADOWANIE&hellip;</span>
+      </div>
+      <div id="timer" class="timer">--:--:--</div>
+      <div class="bar"><div id="barfill" class="barfill"></div></div>
+      <div class="barlabel timeinfo">
+        <span id="progressLabel">POZOSTAŁO 100%</span>
+        <span id="lastReset">NO RESET</span>
+      </div>
+    </section>
+
+    <section class="gate access-gate">
+      <div class="sec-head tchead">
+        <span class="sec-no">ACCESS</span>
+        <span class="gt-title">AUTORYZACJA // PODAJ HASŁO</span>
+      </div>
+      <p id="apphint" class="hint center">Główne hasło aktywuje licznik i przedłuża czas logowania. Komendy TRIGGER/STOP działają jak w konfiguracji.</p>
+      <div class="row center">
+        <input type="password" id="loginPass" placeholder="HASŁO DOSTĘPU" autocomplete="off">
+        <button id="loginBtn" type="button">PRZEDŁUŻ ▸</button>
+      </div>
+      <div id="loginMsg" class="msg center"></div>
+    </section>
+
+  </main>
+
+  <script src="/assets/main.js"></script>
+</body>
+</html>

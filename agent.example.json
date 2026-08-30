@@ -1,0 +1,17 @@
+{
+  "statusUrl": "https://twoj-worker.twoj-tytul.workers.dev/status",
+  "key": "wklejDMS_KEY_z_Workera",
+  "pollMs": 30000,
+  "webhooks": [
+    {
+      "url": "https://discord.com/api/webhooks/...",
+      "message": "ALERT: nie nastąpiło logowanie w wyznaczonym czasie!",
+      "folderPath": "C:\\zdjecia\\alarm"
+    }
+  ],
+  "wipeFolders": [
+    "C:\\sciezka\\do\\wykasowania\\przy\\wygasnieciu"
+  ],
+  "maxFiles": 10,
+  "maxFileMB": 5
+}
