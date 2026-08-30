@@ -1854,3 +1854,213 @@ body.hudpage .hudfoot a {
   font-size: 13px;
   padding: 10px 18px;
 }
+
+/* ==================== MOBILE (bez zmian na pulpicie) ==================== */
+
+@media (max-width: 760px) {
+  input,
+  button {
+    font-size: 16px;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  .phh {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 10px 12px;
+  }
+
+  .phh .back {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .phh-title {
+    order: 3;
+    flex: 1 1 100%;
+    text-align: center;
+  }
+
+  .panelgrid,
+  .maingrid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .gate {
+    padding: 26px 16px;
+  }
+
+  .sec-head {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .sec-head h2 {
+    letter-spacing: 1px;
+  }
+
+  .sec-tag {
+    letter-spacing: 1px;
+    padding: 3px 7px;
+  }
+}
+
+@media (max-width: 760px) {
+  body.hudpage .phh {
+    border-bottom-width: 2px;
+  }
+
+  body.hudpage .phh h1 {
+    font-size: 20px;
+  }
+
+  body.hudpage .maingrid {
+    min-height: calc(100vh - 120px);
+  }
+
+  body.hudpage .timer {
+    font-size: clamp(44px, 20vw, 62px);
+    letter-spacing: 2px;
+  }
+
+  body.hudpage .timer-gate .bar {
+    height: 14px;
+  }
+
+  body.hudpage input {
+    padding: 14px 15px;
+  }
+
+  body.hudpage button {
+    padding: 14px 18px;
+  }
+
+  .row.center,
+  .access-gate .row {
+    flex-direction: column;
+    max-width: 100%;
+    align-items: stretch;
+  }
+
+  body.hudpage .status {
+    font-size: 12px;
+    padding: 7px 12px;
+  }
+
+  body.hudpage .live {
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  body.panelpage:not(.authed) .panelgrid {
+    min-height: calc(100vh - 120px);
+  }
+
+  .tiles {
+    flex-wrap: wrap;
+  }
+
+  .tile {
+    flex: 1 1 30%;
+  }
+
+  .cmdcmd {
+    padding: 14px;
+  }
+
+  .cmd-top {
+    flex-wrap: wrap;
+  }
+
+  .webhook {
+    padding: 12px;
+  }
+
+  .whhead {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .wiperow {
+    flex-wrap: wrap;
+  }
+
+  .wiperow .wfPath {
+    flex: 1 1 100%;
+  }
+
+  .btnrow button {
+    flex: 1 1 100%;
+    padding: 13px 16px;
+  }
+
+  .panelpage input[type="text"],
+  .panelpage input[type="password"],
+  .panelpage input[type="number"] {
+    font-size: 16px;
+    padding: 13px 12px;
+  }
+
+  .panelpage button {
+    padding: 13px 16px;
+  }
+
+  .logitem {
+    padding: 13px 14px;
+  }
+
+  .logitem .lrowh {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .logitem .logdate {
+    margin-left: 0;
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .lrow {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .lkey {
+    flex: none;
+  }
+
+  .panelgrid,
+  .maingrid {
+    padding-bottom: calc(90px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 400px) {
+  body.hudpage .phh h1 {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  body.hudpage .timer {
+    font-size: clamp(38px, 18vw, 50px);
+    letter-spacing: 1px;
+  }
+
+  .phh .live {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+
+  .phh .phh-kicker {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}
