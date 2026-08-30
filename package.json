@@ -1,0 +1,13 @@
+{
+  "name": "dead-man-switch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dead Man Switch — lokalny licznik z alertami Discord i bezpiecznym czyszczeniem folderów",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
